@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --color-primary: #10B981;
+  --color-primary-lt: #F0FDF4; /* Light emerald */
+  --color-secondary: #0D1117;
+  --color-bg-base: #F8F9FA;
+  --color-border-light: #E5E7EB;
+}
+
+@layer base {
+  /* Fix: Ensures the question context is always visible during long data entry */
+  .question-header {
+    position: sticky;
+    top: 64px; /* Offset for main header */
+    z-index: 40;
+    background: #ffffff;
+    border-bottom: 2px solid #ECFDF5;
+    padding: 12px 0;
+  }
+
+  /* Fix: Visual indicator for reconciliation errors */
+  .reconciliation-error {
+    border: 2px solid #EF4444 !important;
+    background-color: #FEF2F2 !important;
+    color: #B91C1C !important;
+  }
+}
+
+.source-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background-color: #EEF2FF;
+  color: #4338CA;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-top: 4px;
+}
+
+.audit-btn {
+  padding: 6px;
+  color: #9CA3AF;
+  border-radius: 6px;
+  transition: all 0.2s;
+  border: 1px solid #E5E7EB;
+}
+
+.audit-btn:hover {
+  background-color: #F9FAFB;
+  color: #111827;
+}
+
+/* Custom indicator dots for Clean Minimalism */
+.ind-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+.ind-dot-Mandatory { background-color: #3B82F6; }
+.ind-dot-Essential { background-color: #10B981; }
+.ind-dot-Leadership { background-color: #8B5CF6; }
+.ind-dot-Conditional { background-color: #F59E0B; }
+
